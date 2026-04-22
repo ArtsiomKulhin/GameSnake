@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1776882012 source:d:\snakec++\snake\main.cpp
+	<stdio.h>
+	<windows.h>
+	<time.h>
+	<stdlib.h>
+
